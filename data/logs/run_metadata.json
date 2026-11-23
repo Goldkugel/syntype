@@ -4251,5 +4251,1757 @@
         "reasoning_tokens": 0
       }
     ]
+  },
+  {
+    "run_id": "628c1fab54a0462c9f914bb79e9e128d",
+    "started": "2026-11-20T17:14:08+00:00",
+    "updated": "2026-11-20T17:16:01+00:00",
+    "host": "gpu",
+    "slurm_job_id": "12283",
+    "python": "3.12.16",
+    "packages": {
+      "model": "3.2.1",
+      "logger": "1.7.0",
+      "vllm": "0.33.0",
+      "torch": "2.14.0",
+      "transformers": "5.20.2"
+    },
+    "model": {
+      "id": "google/medgemma-4b-it",
+      "index": 0,
+      "revision": "290cda5eeccbee130f987c4ad74a59ae6f196408"
+    },
+    "gpus": {
+      "count": 2,
+      "names": [
+        "NVIDIA A40",
+        "NVIDIA A40"
+      ],
+      "cuda": "13.0"
+    },
+    "prompt_files": {
+      "single_prompt.md": "098d2feeddc5905866da3a7e69805e4989110bc039b9c414a63fb277a92700e8",
+      "multiple_prompt1.md": "336e8bab5e7650f96c105ebab7d19998d2938c4e29b8df7273091555e11e6898",
+      "multiple_prompt2.md": "999693b4c0715509ff5f73cfa7876f20668da0f96ed8a92c8790af67cd791580",
+      "multiple_prompt3.md": "156065102a9113bb3a198f2981bae4de3b80e9627edc18b1d8ca7365b333cf4c"
+    },
+    "files": {
+      "checkpoint": "./data/tmp/syntype_medgemma-4b-it.json",
+      "prompt_log": "./data/logs/prompts_medgemma-4b-it.log"
+    },
+    "config": {
+      "model_id": [
+        "google/medgemma-4b-it",
+        "Qwen/Qwen3-4B-Instruct-2507",
+        "mistralai/Mistral-7B-Instruct-v0.2",
+        "Qwen/Qwen3-30B-A3B-Instruct-2507-FP8",
+        "google/medgemma-27b-text-it",
+        "mistralai/Mistral-Small-3.1-24B-Instruct-2503"
+      ],
+      "revision": {},
+      "seed": 2898231092,
+      "temperature": 0.01,
+      "top_p": 0.95,
+      "max_model_len": 32768,
+      "max_num_batched_tokens": 16384,
+      "enforce_eager": false,
+      "gpu_memory_utilization": 0.9,
+      "dtype": "auto",
+      "quantization": null,
+      "enable_prefix_caching": true,
+      "enable_thinking": null,
+      "reasoning_start_tag": "<think>",
+      "reasoning_end_tag": "</think>",
+      "max_tokens": 16384,
+      "prompt_log_folder": "./data/logs/",
+      "prompt_log_file": "prompts.log",
+      "device": "cuda",
+      "metadata_folder": "./data/logs/",
+      "metadata_file": "run_metadata.json",
+      "prompt_folder": "./prompts/",
+      "prompt_files": [
+        "single_prompt.md",
+        "multiple_prompt1.md",
+        "multiple_prompt2.md",
+        "multiple_prompt3.md"
+      ],
+      "prompt_tmp_file": "syntype.json",
+      "prompt_tmp_folder": "./data/tmp/",
+      "chunk_size": 500,
+      "expert_parallel_models": [
+        "Qwen3-30B"
+      ]
+    },
+    "generations": []
+  },
+  {
+    "run_id": "5853ae34954c4dd4b65a4ef057cceac5",
+    "started": "2026-11-20T17:14:06+00:00",
+    "updated": "2026-11-20T17:16:21+00:00",
+    "host": "gpu",
+    "slurm_job_id": "12282",
+    "python": "3.12.16",
+    "packages": {
+      "model": "3.2.1",
+      "logger": "1.7.0",
+      "vllm": "0.33.0",
+      "torch": "2.14.0",
+      "transformers": "5.20.2"
+    },
+    "model": {
+      "id": "google/medgemma-4b-it",
+      "index": 0,
+      "revision": "290cda5eeccbee130f987c4ad74a59ae6f196408"
+    },
+    "gpus": {
+      "count": 2,
+      "names": [
+        "NVIDIA A40",
+        "NVIDIA A40"
+      ],
+      "cuda": "13.0"
+    },
+    "prompt_files": {
+      "single_prompt.md": "098d2feeddc5905866da3a7e69805e4989110bc039b9c414a63fb277a92700e8",
+      "multiple_prompt1.md": "336e8bab5e7650f96c105ebab7d19998d2938c4e29b8df7273091555e11e6898",
+      "multiple_prompt2.md": "999693b4c0715509ff5f73cfa7876f20668da0f96ed8a92c8790af67cd791580",
+      "multiple_prompt3.md": "156065102a9113bb3a198f2981bae4de3b80e9627edc18b1d8ca7365b333cf4c"
+    },
+    "files": {
+      "checkpoint": "./data/tmp/syntype_medgemma-4b-it_Test_NoDef_NoCom_NoStr_NoCOT_FS.json",
+      "prompt_log": "./data/logs/prompts_medgemma-4b-it_Test_NoDef_NoCom_NoStr_NoCOT_FS.log"
+    },
+    "config": {
+      "model_id": [
+        "google/medgemma-4b-it",
+        "Qwen/Qwen3-4B-Instruct-2507",
+        "mistralai/Mistral-7B-Instruct-v0.2",
+        "Qwen/Qwen3-30B-A3B-Instruct-2507-FP8",
+        "google/medgemma-27b-text-it",
+        "mistralai/Mistral-Small-3.1-24B-Instruct-2503"
+      ],
+      "revision": {},
+      "seed": 2898231092,
+      "temperature": 0.01,
+      "top_p": 0.95,
+      "max_model_len": 32768,
+      "max_num_batched_tokens": 16384,
+      "enforce_eager": false,
+      "gpu_memory_utilization": 0.9,
+      "dtype": "auto",
+      "quantization": null,
+      "enable_prefix_caching": true,
+      "enable_thinking": null,
+      "reasoning_start_tag": "<think>",
+      "reasoning_end_tag": "</think>",
+      "max_tokens": 16384,
+      "prompt_log_folder": "./data/logs/",
+      "prompt_log_file": "prompts.log",
+      "device": "cuda",
+      "metadata_folder": "./data/logs/",
+      "metadata_file": "run_metadata.json",
+      "prompt_folder": "./prompts/",
+      "prompt_files": [
+        "single_prompt.md",
+        "multiple_prompt1.md",
+        "multiple_prompt2.md",
+        "multiple_prompt3.md"
+      ],
+      "prompt_tmp_file": "syntype.json",
+      "prompt_tmp_folder": "./data/tmp/",
+      "chunk_size": 500,
+      "expert_parallel_models": [
+        "Qwen3-30B"
+      ]
+    },
+    "generations": [
+      {
+        "started": "2026-11-20T17:16:00+00:00",
+        "seed": 2898231092,
+        "finished": "2026-11-20T17:16:21+00:00",
+        "seconds": 20.7,
+        "histories": 1000,
+        "answers": 1000,
+        "stored": 0,
+        "shared": 0,
+        "skipped": [],
+        "truncated": [],
+        "prompt_tokens": 991066,
+        "generated_tokens": 78067,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "d4c5f0724bd84d2d81d1b68eccf0ff41",
+    "started": "2026-11-20T17:16:26+00:00",
+    "updated": "2026-11-20T17:18:49+00:00",
+    "host": "gpu",
+    "slurm_job_id": "12282",
+    "python": "3.12.16",
+    "packages": {
+      "model": "3.2.1",
+      "logger": "1.7.0",
+      "vllm": "0.33.0",
+      "torch": "2.14.0",
+      "transformers": "5.20.2"
+    },
+    "model": {
+      "id": "Qwen/Qwen3-4B-Instruct-2507",
+      "index": 1,
+      "revision": "cdbee75f17c01a7cc42f958dc650907174af0554"
+    },
+    "gpus": {
+      "count": 2,
+      "names": [
+        "NVIDIA A40",
+        "NVIDIA A40"
+      ],
+      "cuda": "13.0"
+    },
+    "prompt_files": {
+      "single_prompt.md": "098d2feeddc5905866da3a7e69805e4989110bc039b9c414a63fb277a92700e8",
+      "multiple_prompt1.md": "336e8bab5e7650f96c105ebab7d19998d2938c4e29b8df7273091555e11e6898",
+      "multiple_prompt2.md": "999693b4c0715509ff5f73cfa7876f20668da0f96ed8a92c8790af67cd791580",
+      "multiple_prompt3.md": "156065102a9113bb3a198f2981bae4de3b80e9627edc18b1d8ca7365b333cf4c"
+    },
+    "files": {
+      "checkpoint": "./data/tmp/syntype_Qwen3-4B-Instruct-2507_Test_NoDef_NoCom_NoStr_NoCOT_FS.json",
+      "prompt_log": "./data/logs/prompts_Qwen3-4B-Instruct-2507_Test_NoDef_NoCom_NoStr_NoCOT_FS.log"
+    },
+    "config": {
+      "model_id": [
+        "google/medgemma-4b-it",
+        "Qwen/Qwen3-4B-Instruct-2507",
+        "mistralai/Mistral-7B-Instruct-v0.2",
+        "Qwen/Qwen3-30B-A3B-Instruct-2507-FP8",
+        "google/medgemma-27b-text-it",
+        "mistralai/Mistral-Small-3.1-24B-Instruct-2503"
+      ],
+      "revision": {},
+      "seed": 2898231092,
+      "temperature": 0.01,
+      "top_p": 0.95,
+      "max_model_len": 32768,
+      "max_num_batched_tokens": 16384,
+      "enforce_eager": false,
+      "gpu_memory_utilization": 0.9,
+      "dtype": "auto",
+      "quantization": null,
+      "enable_prefix_caching": true,
+      "enable_thinking": null,
+      "reasoning_start_tag": "<think>",
+      "reasoning_end_tag": "</think>",
+      "max_tokens": 16384,
+      "prompt_log_folder": "./data/logs/",
+      "prompt_log_file": "prompts.log",
+      "device": "cuda",
+      "metadata_folder": "./data/logs/",
+      "metadata_file": "run_metadata.json",
+      "prompt_folder": "./prompts/",
+      "prompt_files": [
+        "single_prompt.md",
+        "multiple_prompt1.md",
+        "multiple_prompt2.md",
+        "multiple_prompt3.md"
+      ],
+      "prompt_tmp_file": "syntype.json",
+      "prompt_tmp_folder": "./data/tmp/",
+      "chunk_size": 500,
+      "expert_parallel_models": [
+        "Qwen3-30B"
+      ]
+    },
+    "generations": [
+      {
+        "started": "2026-11-20T17:18:22+00:00",
+        "seed": 2898231092,
+        "finished": "2026-11-20T17:18:49+00:00",
+        "seconds": 27.3,
+        "histories": 1000,
+        "answers": 1000,
+        "stored": 0,
+        "shared": 0,
+        "skipped": [],
+        "truncated": [],
+        "prompt_tokens": 954774,
+        "generated_tokens": 102308,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "78ead16c3c6947268af5621405388b2e",
+    "started": "2026-11-20T17:18:56+00:00",
+    "updated": "2026-11-20T17:21:29+00:00",
+    "host": "gpu",
+    "slurm_job_id": "12282",
+    "python": "3.12.16",
+    "packages": {
+      "model": "3.2.1",
+      "logger": "1.7.0",
+      "vllm": "0.33.0",
+      "torch": "2.14.0",
+      "transformers": "5.20.2"
+    },
+    "model": {
+      "id": "mistralai/Mistral-7B-Instruct-v0.2",
+      "index": 2,
+      "revision": "63a8b081895390a26e140280378bc85ec8bce07a"
+    },
+    "gpus": {
+      "count": 2,
+      "names": [
+        "NVIDIA A40",
+        "NVIDIA A40"
+      ],
+      "cuda": "13.0"
+    },
+    "prompt_files": {
+      "single_prompt.md": "098d2feeddc5905866da3a7e69805e4989110bc039b9c414a63fb277a92700e8",
+      "multiple_prompt1.md": "336e8bab5e7650f96c105ebab7d19998d2938c4e29b8df7273091555e11e6898",
+      "multiple_prompt2.md": "999693b4c0715509ff5f73cfa7876f20668da0f96ed8a92c8790af67cd791580",
+      "multiple_prompt3.md": "156065102a9113bb3a198f2981bae4de3b80e9627edc18b1d8ca7365b333cf4c"
+    },
+    "files": {
+      "checkpoint": "./data/tmp/syntype_Mistral-7B-Instruct-v0.2_Test_NoDef_NoCom_NoStr_NoCOT_FS.json",
+      "prompt_log": "./data/logs/prompts_Mistral-7B-Instruct-v0.2_Test_NoDef_NoCom_NoStr_NoCOT_FS.log"
+    },
+    "config": {
+      "model_id": [
+        "google/medgemma-4b-it",
+        "Qwen/Qwen3-4B-Instruct-2507",
+        "mistralai/Mistral-7B-Instruct-v0.2",
+        "Qwen/Qwen3-30B-A3B-Instruct-2507-FP8",
+        "google/medgemma-27b-text-it",
+        "mistralai/Mistral-Small-3.1-24B-Instruct-2503"
+      ],
+      "revision": {},
+      "seed": 2898231092,
+      "temperature": 0.01,
+      "top_p": 0.95,
+      "max_model_len": 32768,
+      "max_num_batched_tokens": 16384,
+      "enforce_eager": false,
+      "gpu_memory_utilization": 0.9,
+      "dtype": "auto",
+      "quantization": null,
+      "enable_prefix_caching": true,
+      "enable_thinking": null,
+      "reasoning_start_tag": "<think>",
+      "reasoning_end_tag": "</think>",
+      "max_tokens": 16384,
+      "prompt_log_folder": "./data/logs/",
+      "prompt_log_file": "prompts.log",
+      "device": "cuda",
+      "metadata_folder": "./data/logs/",
+      "metadata_file": "run_metadata.json",
+      "prompt_folder": "./prompts/",
+      "prompt_files": [
+        "single_prompt.md",
+        "multiple_prompt1.md",
+        "multiple_prompt2.md",
+        "multiple_prompt3.md"
+      ],
+      "prompt_tmp_file": "syntype.json",
+      "prompt_tmp_folder": "./data/tmp/",
+      "chunk_size": 500,
+      "expert_parallel_models": [
+        "Qwen3-30B"
+      ]
+    },
+    "generations": [
+      {
+        "started": "2026-11-20T17:20:55+00:00",
+        "seed": 2898231092,
+        "finished": "2026-11-20T17:21:29+00:00",
+        "seconds": 34.7,
+        "histories": 1000,
+        "answers": 1000,
+        "stored": 0,
+        "shared": 0,
+        "skipped": [],
+        "truncated": [],
+        "prompt_tokens": 1154228,
+        "generated_tokens": 93163,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "7e2522e2bd0f4610a770865acb37ca52",
+    "started": "2026-11-20T17:21:36+00:00",
+    "updated": "2026-11-20T17:24:53+00:00",
+    "host": "gpu",
+    "slurm_job_id": "12282",
+    "python": "3.12.16",
+    "packages": {
+      "model": "3.2.1",
+      "logger": "1.7.0",
+      "vllm": "0.33.0",
+      "torch": "2.14.0",
+      "transformers": "5.20.2"
+    },
+    "model": {
+      "id": "Qwen/Qwen3-30B-A3B-Instruct-2507-FP8",
+      "index": 3,
+      "revision": "5a5a776300a41aaa681dd7ff0106608ef2bc90db"
+    },
+    "gpus": {
+      "count": 2,
+      "names": [
+        "NVIDIA A40",
+        "NVIDIA A40"
+      ],
+      "cuda": "13.0"
+    },
+    "prompt_files": {
+      "single_prompt.md": "098d2feeddc5905866da3a7e69805e4989110bc039b9c414a63fb277a92700e8",
+      "multiple_prompt1.md": "336e8bab5e7650f96c105ebab7d19998d2938c4e29b8df7273091555e11e6898",
+      "multiple_prompt2.md": "999693b4c0715509ff5f73cfa7876f20668da0f96ed8a92c8790af67cd791580",
+      "multiple_prompt3.md": "156065102a9113bb3a198f2981bae4de3b80e9627edc18b1d8ca7365b333cf4c"
+    },
+    "files": {
+      "checkpoint": "./data/tmp/syntype_Qwen3-30B-A3B-Instruct-2507-FP8_Test_NoDef_NoCom_NoStr_NoCOT_FS.json",
+      "prompt_log": "./data/logs/prompts_Qwen3-30B-A3B-Instruct-2507-FP8_Test_NoDef_NoCom_NoStr_NoCOT_FS.log"
+    },
+    "config": {
+      "model_id": [
+        "google/medgemma-4b-it",
+        "Qwen/Qwen3-4B-Instruct-2507",
+        "mistralai/Mistral-7B-Instruct-v0.2",
+        "Qwen/Qwen3-30B-A3B-Instruct-2507-FP8",
+        "google/medgemma-27b-text-it",
+        "mistralai/Mistral-Small-3.1-24B-Instruct-2503"
+      ],
+      "revision": {},
+      "seed": 2898231092,
+      "temperature": 0.01,
+      "top_p": 0.95,
+      "max_model_len": 32768,
+      "max_num_batched_tokens": 16384,
+      "enforce_eager": false,
+      "gpu_memory_utilization": 0.9,
+      "dtype": "auto",
+      "quantization": null,
+      "enable_prefix_caching": true,
+      "enable_thinking": null,
+      "reasoning_start_tag": "<think>",
+      "reasoning_end_tag": "</think>",
+      "max_tokens": 16384,
+      "prompt_log_folder": "./data/logs/",
+      "prompt_log_file": "prompts.log",
+      "device": "cuda",
+      "metadata_folder": "./data/logs/",
+      "metadata_file": "run_metadata.json",
+      "prompt_folder": "./prompts/",
+      "prompt_files": [
+        "single_prompt.md",
+        "multiple_prompt1.md",
+        "multiple_prompt2.md",
+        "multiple_prompt3.md"
+      ],
+      "prompt_tmp_file": "syntype.json",
+      "prompt_tmp_folder": "./data/tmp/",
+      "chunk_size": 500,
+      "expert_parallel_models": [
+        "Qwen3-30B"
+      ]
+    },
+    "generations": [
+      {
+        "started": "2026-11-20T17:24:19+00:00",
+        "seed": 2898231092,
+        "finished": "2026-11-20T17:24:53+00:00",
+        "seconds": 34.1,
+        "histories": 1000,
+        "answers": 1000,
+        "stored": 0,
+        "shared": 0,
+        "skipped": [],
+        "truncated": [],
+        "prompt_tokens": 954774,
+        "generated_tokens": 92180,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "fdec94938c09410b971ac02311c6a886",
+    "started": "2026-11-20T17:25:00+00:00",
+    "updated": "2026-11-20T17:29:35+00:00",
+    "host": "gpu",
+    "slurm_job_id": "12282",
+    "python": "3.12.16",
+    "packages": {
+      "model": "3.2.1",
+      "logger": "1.7.0",
+      "vllm": "0.33.0",
+      "torch": "2.14.0",
+      "transformers": "5.20.2"
+    },
+    "model": {
+      "id": "google/medgemma-27b-text-it",
+      "index": 4,
+      "revision": "5b667cf2ddcf064085bc90952edb35a0edbfb79c"
+    },
+    "gpus": {
+      "count": 2,
+      "names": [
+        "NVIDIA A40",
+        "NVIDIA A40"
+      ],
+      "cuda": "13.0"
+    },
+    "prompt_files": {
+      "single_prompt.md": "098d2feeddc5905866da3a7e69805e4989110bc039b9c414a63fb277a92700e8",
+      "multiple_prompt1.md": "336e8bab5e7650f96c105ebab7d19998d2938c4e29b8df7273091555e11e6898",
+      "multiple_prompt2.md": "999693b4c0715509ff5f73cfa7876f20668da0f96ed8a92c8790af67cd791580",
+      "multiple_prompt3.md": "156065102a9113bb3a198f2981bae4de3b80e9627edc18b1d8ca7365b333cf4c"
+    },
+    "files": {
+      "checkpoint": "./data/tmp/syntype_medgemma-27b-text-it_Test_NoDef_NoCom_NoStr_NoCOT_FS.json",
+      "prompt_log": "./data/logs/prompts_medgemma-27b-text-it_Test_NoDef_NoCom_NoStr_NoCOT_FS.log"
+    },
+    "config": {
+      "model_id": [
+        "google/medgemma-4b-it",
+        "Qwen/Qwen3-4B-Instruct-2507",
+        "mistralai/Mistral-7B-Instruct-v0.2",
+        "Qwen/Qwen3-30B-A3B-Instruct-2507-FP8",
+        "google/medgemma-27b-text-it",
+        "mistralai/Mistral-Small-3.1-24B-Instruct-2503"
+      ],
+      "revision": {},
+      "seed": 2898231092,
+      "temperature": 0.01,
+      "top_p": 0.95,
+      "max_model_len": 32768,
+      "max_num_batched_tokens": 16384,
+      "enforce_eager": false,
+      "gpu_memory_utilization": 0.9,
+      "dtype": "auto",
+      "quantization": null,
+      "enable_prefix_caching": true,
+      "enable_thinking": null,
+      "reasoning_start_tag": "<think>",
+      "reasoning_end_tag": "</think>",
+      "max_tokens": 16384,
+      "prompt_log_folder": "./data/logs/",
+      "prompt_log_file": "prompts.log",
+      "device": "cuda",
+      "metadata_folder": "./data/logs/",
+      "metadata_file": "run_metadata.json",
+      "prompt_folder": "./prompts/",
+      "prompt_files": [
+        "single_prompt.md",
+        "multiple_prompt1.md",
+        "multiple_prompt2.md",
+        "multiple_prompt3.md"
+      ],
+      "prompt_tmp_file": "syntype.json",
+      "prompt_tmp_folder": "./data/tmp/",
+      "chunk_size": 500,
+      "expert_parallel_models": [
+        "Qwen3-30B"
+      ]
+    },
+    "generations": [
+      {
+        "started": "2026-11-20T17:28:12+00:00",
+        "seed": 2898231092,
+        "finished": "2026-11-20T17:29:35+00:00",
+        "seconds": 82.5,
+        "histories": 1000,
+        "answers": 1000,
+        "stored": 0,
+        "shared": 0,
+        "skipped": [],
+        "truncated": [],
+        "prompt_tokens": 991066,
+        "generated_tokens": 81256,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "3c3716d8b9f44d52a9bb8c85f1ba1124",
+    "started": "2026-11-20T17:36:29+00:00",
+    "updated": "2026-11-20T17:38:41+00:00",
+    "host": "gpu",
+    "slurm_job_id": "12348",
+    "python": "3.12.16",
+    "packages": {
+      "model": "3.2.1",
+      "logger": "1.7.0",
+      "vllm": "0.33.0",
+      "torch": "2.14.0",
+      "transformers": "5.20.2"
+    },
+    "model": {
+      "id": "google/medgemma-4b-it",
+      "index": 0,
+      "revision": "290cda5eeccbee130f987c4ad74a59ae6f196408"
+    },
+    "gpus": {
+      "count": 2,
+      "names": [
+        "NVIDIA A40",
+        "NVIDIA A40"
+      ],
+      "cuda": "13.0"
+    },
+    "prompt_files": {
+      "single_prompt.md": "098d2feeddc5905866da3a7e69805e4989110bc039b9c414a63fb277a92700e8",
+      "multiple_prompt1.md": "336e8bab5e7650f96c105ebab7d19998d2938c4e29b8df7273091555e11e6898",
+      "multiple_prompt2.md": "999693b4c0715509ff5f73cfa7876f20668da0f96ed8a92c8790af67cd791580",
+      "multiple_prompt3.md": "156065102a9113bb3a198f2981bae4de3b80e9627edc18b1d8ca7365b333cf4c"
+    },
+    "files": {
+      "checkpoint": "./data/tmp/syntype_medgemma-4b-it_Test_NoDef_NoCom_NoStr_NoCOT_FS.json",
+      "prompt_log": "./data/logs/prompts_medgemma-4b-it_Test_NoDef_NoCom_NoStr_NoCOT_FS.log"
+    },
+    "config": {
+      "model_id": [
+        "google/medgemma-4b-it",
+        "Qwen/Qwen3-4B-Instruct-2507",
+        "mistralai/Mistral-7B-Instruct-v0.2",
+        "Qwen/Qwen3-30B-A3B-Instruct-2507-FP8",
+        "google/medgemma-27b-text-it",
+        "mistralai/Mistral-Small-3.1-24B-Instruct-2503"
+      ],
+      "revision": {},
+      "seed": 2898231092,
+      "temperature": 0.01,
+      "top_p": 0.95,
+      "max_model_len": 32768,
+      "max_num_batched_tokens": 16384,
+      "enforce_eager": false,
+      "gpu_memory_utilization": 0.9,
+      "dtype": "auto",
+      "quantization": null,
+      "enable_prefix_caching": true,
+      "enable_thinking": null,
+      "reasoning_start_tag": "<think>",
+      "reasoning_end_tag": "</think>",
+      "max_tokens": 16384,
+      "prompt_log_folder": "./data/logs/",
+      "prompt_log_file": "prompts.log",
+      "device": "cuda",
+      "metadata_folder": "./data/logs/",
+      "metadata_file": "run_metadata.json",
+      "prompt_folder": "./prompts/",
+      "prompt_files": [
+        "single_prompt.md",
+        "multiple_prompt1.md",
+        "multiple_prompt2.md",
+        "multiple_prompt3.md"
+      ],
+      "prompt_tmp_file": "syntype.json",
+      "prompt_tmp_folder": "./data/tmp/",
+      "chunk_size": 500,
+      "expert_parallel_models": [
+        "Qwen3-30B"
+      ]
+    },
+    "generations": [
+      {
+        "started": "2026-11-20T17:38:20+00:00",
+        "seed": 2898231092,
+        "finished": "2026-11-20T17:38:41+00:00",
+        "seconds": 20.7,
+        "histories": 1000,
+        "answers": 1000,
+        "stored": 0,
+        "shared": 0,
+        "skipped": [],
+        "truncated": [],
+        "prompt_tokens": 991066,
+        "generated_tokens": 78198,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "25adbe4e4d314f8a9aa47d9e1bed0df8",
+    "started": "2026-11-20T17:38:46+00:00",
+    "updated": "2026-11-20T17:41:10+00:00",
+    "host": "gpu",
+    "slurm_job_id": "12348",
+    "python": "3.12.16",
+    "packages": {
+      "model": "3.2.1",
+      "logger": "1.7.0",
+      "vllm": "0.33.0",
+      "torch": "2.14.0",
+      "transformers": "5.20.2"
+    },
+    "model": {
+      "id": "Qwen/Qwen3-4B-Instruct-2507",
+      "index": 1,
+      "revision": "cdbee75f17c01a7cc42f958dc650907174af0554"
+    },
+    "gpus": {
+      "count": 2,
+      "names": [
+        "NVIDIA A40",
+        "NVIDIA A40"
+      ],
+      "cuda": "13.0"
+    },
+    "prompt_files": {
+      "single_prompt.md": "098d2feeddc5905866da3a7e69805e4989110bc039b9c414a63fb277a92700e8",
+      "multiple_prompt1.md": "336e8bab5e7650f96c105ebab7d19998d2938c4e29b8df7273091555e11e6898",
+      "multiple_prompt2.md": "999693b4c0715509ff5f73cfa7876f20668da0f96ed8a92c8790af67cd791580",
+      "multiple_prompt3.md": "156065102a9113bb3a198f2981bae4de3b80e9627edc18b1d8ca7365b333cf4c"
+    },
+    "files": {
+      "checkpoint": "./data/tmp/syntype_Qwen3-4B-Instruct-2507_Test_NoDef_NoCom_NoStr_NoCOT_FS.json",
+      "prompt_log": "./data/logs/prompts_Qwen3-4B-Instruct-2507_Test_NoDef_NoCom_NoStr_NoCOT_FS.log"
+    },
+    "config": {
+      "model_id": [
+        "google/medgemma-4b-it",
+        "Qwen/Qwen3-4B-Instruct-2507",
+        "mistralai/Mistral-7B-Instruct-v0.2",
+        "Qwen/Qwen3-30B-A3B-Instruct-2507-FP8",
+        "google/medgemma-27b-text-it",
+        "mistralai/Mistral-Small-3.1-24B-Instruct-2503"
+      ],
+      "revision": {},
+      "seed": 2898231092,
+      "temperature": 0.01,
+      "top_p": 0.95,
+      "max_model_len": 32768,
+      "max_num_batched_tokens": 16384,
+      "enforce_eager": false,
+      "gpu_memory_utilization": 0.9,
+      "dtype": "auto",
+      "quantization": null,
+      "enable_prefix_caching": true,
+      "enable_thinking": null,
+      "reasoning_start_tag": "<think>",
+      "reasoning_end_tag": "</think>",
+      "max_tokens": 16384,
+      "prompt_log_folder": "./data/logs/",
+      "prompt_log_file": "prompts.log",
+      "device": "cuda",
+      "metadata_folder": "./data/logs/",
+      "metadata_file": "run_metadata.json",
+      "prompt_folder": "./prompts/",
+      "prompt_files": [
+        "single_prompt.md",
+        "multiple_prompt1.md",
+        "multiple_prompt2.md",
+        "multiple_prompt3.md"
+      ],
+      "prompt_tmp_file": "syntype.json",
+      "prompt_tmp_folder": "./data/tmp/",
+      "chunk_size": 500,
+      "expert_parallel_models": [
+        "Qwen3-30B"
+      ]
+    },
+    "generations": [
+      {
+        "started": "2026-11-20T17:40:42+00:00",
+        "seed": 2898231092,
+        "finished": "2026-11-20T17:41:10+00:00",
+        "seconds": 28.2,
+        "histories": 1000,
+        "answers": 1000,
+        "stored": 0,
+        "shared": 0,
+        "skipped": [],
+        "truncated": [],
+        "prompt_tokens": 954774,
+        "generated_tokens": 102394,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "e3677fc9d72f4d18883b8e925cd129b8",
+    "started": "2026-11-20T17:41:17+00:00",
+    "updated": "2026-11-20T17:43:44+00:00",
+    "host": "gpu",
+    "slurm_job_id": "12348",
+    "python": "3.12.16",
+    "packages": {
+      "model": "3.2.1",
+      "logger": "1.7.0",
+      "vllm": "0.33.0",
+      "torch": "2.14.0",
+      "transformers": "5.20.2"
+    },
+    "model": {
+      "id": "mistralai/Mistral-7B-Instruct-v0.2",
+      "index": 2,
+      "revision": "63a8b081895390a26e140280378bc85ec8bce07a"
+    },
+    "gpus": {
+      "count": 2,
+      "names": [
+        "NVIDIA A40",
+        "NVIDIA A40"
+      ],
+      "cuda": "13.0"
+    },
+    "prompt_files": {
+      "single_prompt.md": "098d2feeddc5905866da3a7e69805e4989110bc039b9c414a63fb277a92700e8",
+      "multiple_prompt1.md": "336e8bab5e7650f96c105ebab7d19998d2938c4e29b8df7273091555e11e6898",
+      "multiple_prompt2.md": "999693b4c0715509ff5f73cfa7876f20668da0f96ed8a92c8790af67cd791580",
+      "multiple_prompt3.md": "156065102a9113bb3a198f2981bae4de3b80e9627edc18b1d8ca7365b333cf4c"
+    },
+    "files": {
+      "checkpoint": "./data/tmp/syntype_Mistral-7B-Instruct-v0.2_Test_NoDef_NoCom_NoStr_NoCOT_FS.json",
+      "prompt_log": "./data/logs/prompts_Mistral-7B-Instruct-v0.2_Test_NoDef_NoCom_NoStr_NoCOT_FS.log"
+    },
+    "config": {
+      "model_id": [
+        "google/medgemma-4b-it",
+        "Qwen/Qwen3-4B-Instruct-2507",
+        "mistralai/Mistral-7B-Instruct-v0.2",
+        "Qwen/Qwen3-30B-A3B-Instruct-2507-FP8",
+        "google/medgemma-27b-text-it",
+        "mistralai/Mistral-Small-3.1-24B-Instruct-2503"
+      ],
+      "revision": {},
+      "seed": 2898231092,
+      "temperature": 0.01,
+      "top_p": 0.95,
+      "max_model_len": 32768,
+      "max_num_batched_tokens": 16384,
+      "enforce_eager": false,
+      "gpu_memory_utilization": 0.9,
+      "dtype": "auto",
+      "quantization": null,
+      "enable_prefix_caching": true,
+      "enable_thinking": null,
+      "reasoning_start_tag": "<think>",
+      "reasoning_end_tag": "</think>",
+      "max_tokens": 16384,
+      "prompt_log_folder": "./data/logs/",
+      "prompt_log_file": "prompts.log",
+      "device": "cuda",
+      "metadata_folder": "./data/logs/",
+      "metadata_file": "run_metadata.json",
+      "prompt_folder": "./prompts/",
+      "prompt_files": [
+        "single_prompt.md",
+        "multiple_prompt1.md",
+        "multiple_prompt2.md",
+        "multiple_prompt3.md"
+      ],
+      "prompt_tmp_file": "syntype.json",
+      "prompt_tmp_folder": "./data/tmp/",
+      "chunk_size": 500,
+      "expert_parallel_models": [
+        "Qwen3-30B"
+      ]
+    },
+    "generations": [
+      {
+        "started": "2026-11-20T17:43:09+00:00",
+        "seed": 2898231092,
+        "finished": "2026-11-20T17:43:44+00:00",
+        "seconds": 34.6,
+        "histories": 1000,
+        "answers": 1000,
+        "stored": 0,
+        "shared": 0,
+        "skipped": [],
+        "truncated": [],
+        "prompt_tokens": 1154228,
+        "generated_tokens": 92658,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "26ca334cecea466c9df72217fa8a2de1",
+    "started": "2026-11-20T17:43:51+00:00",
+    "updated": "2026-11-20T17:46:58+00:00",
+    "host": "gpu",
+    "slurm_job_id": "12348",
+    "python": "3.12.16",
+    "packages": {
+      "model": "3.2.1",
+      "logger": "1.7.0",
+      "vllm": "0.33.0",
+      "torch": "2.14.0",
+      "transformers": "5.20.2"
+    },
+    "model": {
+      "id": "Qwen/Qwen3-30B-A3B-Instruct-2507-FP8",
+      "index": 3,
+      "revision": "5a5a776300a41aaa681dd7ff0106608ef2bc90db"
+    },
+    "gpus": {
+      "count": 2,
+      "names": [
+        "NVIDIA A40",
+        "NVIDIA A40"
+      ],
+      "cuda": "13.0"
+    },
+    "prompt_files": {
+      "single_prompt.md": "098d2feeddc5905866da3a7e69805e4989110bc039b9c414a63fb277a92700e8",
+      "multiple_prompt1.md": "336e8bab5e7650f96c105ebab7d19998d2938c4e29b8df7273091555e11e6898",
+      "multiple_prompt2.md": "999693b4c0715509ff5f73cfa7876f20668da0f96ed8a92c8790af67cd791580",
+      "multiple_prompt3.md": "156065102a9113bb3a198f2981bae4de3b80e9627edc18b1d8ca7365b333cf4c"
+    },
+    "files": {
+      "checkpoint": "./data/tmp/syntype_Qwen3-30B-A3B-Instruct-2507-FP8_Test_NoDef_NoCom_NoStr_NoCOT_FS.json",
+      "prompt_log": "./data/logs/prompts_Qwen3-30B-A3B-Instruct-2507-FP8_Test_NoDef_NoCom_NoStr_NoCOT_FS.log"
+    },
+    "config": {
+      "model_id": [
+        "google/medgemma-4b-it",
+        "Qwen/Qwen3-4B-Instruct-2507",
+        "mistralai/Mistral-7B-Instruct-v0.2",
+        "Qwen/Qwen3-30B-A3B-Instruct-2507-FP8",
+        "google/medgemma-27b-text-it",
+        "mistralai/Mistral-Small-3.1-24B-Instruct-2503"
+      ],
+      "revision": {},
+      "seed": 2898231092,
+      "temperature": 0.01,
+      "top_p": 0.95,
+      "max_model_len": 32768,
+      "max_num_batched_tokens": 16384,
+      "enforce_eager": false,
+      "gpu_memory_utilization": 0.9,
+      "dtype": "auto",
+      "quantization": null,
+      "enable_prefix_caching": true,
+      "enable_thinking": null,
+      "reasoning_start_tag": "<think>",
+      "reasoning_end_tag": "</think>",
+      "max_tokens": 16384,
+      "prompt_log_folder": "./data/logs/",
+      "prompt_log_file": "prompts.log",
+      "device": "cuda",
+      "metadata_folder": "./data/logs/",
+      "metadata_file": "run_metadata.json",
+      "prompt_folder": "./prompts/",
+      "prompt_files": [
+        "single_prompt.md",
+        "multiple_prompt1.md",
+        "multiple_prompt2.md",
+        "multiple_prompt3.md"
+      ],
+      "prompt_tmp_file": "syntype.json",
+      "prompt_tmp_folder": "./data/tmp/",
+      "chunk_size": 500,
+      "expert_parallel_models": [
+        "Qwen3-30B"
+      ]
+    },
+    "generations": [
+      {
+        "started": "2026-11-20T17:46:26+00:00",
+        "seed": 2898231092,
+        "finished": "2026-11-20T17:46:58+00:00",
+        "seconds": 32.5,
+        "histories": 1000,
+        "answers": 1000,
+        "stored": 0,
+        "shared": 0,
+        "skipped": [],
+        "truncated": [],
+        "prompt_tokens": 954774,
+        "generated_tokens": 92020,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "2f2eca7d67404e5b9b429b74b54d1c35",
+    "started": "2026-11-20T17:47:06+00:00",
+    "updated": "2026-11-20T17:51:10+00:00",
+    "host": "gpu",
+    "slurm_job_id": "12348",
+    "python": "3.12.16",
+    "packages": {
+      "model": "3.2.1",
+      "logger": "1.7.0",
+      "vllm": "0.33.0",
+      "torch": "2.14.0",
+      "transformers": "5.20.2"
+    },
+    "model": {
+      "id": "google/medgemma-27b-text-it",
+      "index": 4,
+      "revision": "5b667cf2ddcf064085bc90952edb35a0edbfb79c"
+    },
+    "gpus": {
+      "count": 2,
+      "names": [
+        "NVIDIA A40",
+        "NVIDIA A40"
+      ],
+      "cuda": "13.0"
+    },
+    "prompt_files": {
+      "single_prompt.md": "098d2feeddc5905866da3a7e69805e4989110bc039b9c414a63fb277a92700e8",
+      "multiple_prompt1.md": "336e8bab5e7650f96c105ebab7d19998d2938c4e29b8df7273091555e11e6898",
+      "multiple_prompt2.md": "999693b4c0715509ff5f73cfa7876f20668da0f96ed8a92c8790af67cd791580",
+      "multiple_prompt3.md": "156065102a9113bb3a198f2981bae4de3b80e9627edc18b1d8ca7365b333cf4c"
+    },
+    "files": {
+      "checkpoint": "./data/tmp/syntype_medgemma-27b-text-it_Test_NoDef_NoCom_NoStr_NoCOT_FS.json",
+      "prompt_log": "./data/logs/prompts_medgemma-27b-text-it_Test_NoDef_NoCom_NoStr_NoCOT_FS.log"
+    },
+    "config": {
+      "model_id": [
+        "google/medgemma-4b-it",
+        "Qwen/Qwen3-4B-Instruct-2507",
+        "mistralai/Mistral-7B-Instruct-v0.2",
+        "Qwen/Qwen3-30B-A3B-Instruct-2507-FP8",
+        "google/medgemma-27b-text-it",
+        "mistralai/Mistral-Small-3.1-24B-Instruct-2503"
+      ],
+      "revision": {},
+      "seed": 2898231092,
+      "temperature": 0.01,
+      "top_p": 0.95,
+      "max_model_len": 32768,
+      "max_num_batched_tokens": 16384,
+      "enforce_eager": false,
+      "gpu_memory_utilization": 0.9,
+      "dtype": "auto",
+      "quantization": null,
+      "enable_prefix_caching": true,
+      "enable_thinking": null,
+      "reasoning_start_tag": "<think>",
+      "reasoning_end_tag": "</think>",
+      "max_tokens": 16384,
+      "prompt_log_folder": "./data/logs/",
+      "prompt_log_file": "prompts.log",
+      "device": "cuda",
+      "metadata_folder": "./data/logs/",
+      "metadata_file": "run_metadata.json",
+      "prompt_folder": "./prompts/",
+      "prompt_files": [
+        "single_prompt.md",
+        "multiple_prompt1.md",
+        "multiple_prompt2.md",
+        "multiple_prompt3.md"
+      ],
+      "prompt_tmp_file": "syntype.json",
+      "prompt_tmp_folder": "./data/tmp/",
+      "chunk_size": 500,
+      "expert_parallel_models": [
+        "Qwen3-30B"
+      ]
+    },
+    "generations": [
+      {
+        "started": "2026-11-20T17:49:47+00:00",
+        "seed": 2898231092,
+        "finished": "2026-11-20T17:51:10+00:00",
+        "seconds": 82.8,
+        "histories": 1000,
+        "answers": 1000,
+        "stored": 0,
+        "shared": 0,
+        "skipped": [],
+        "truncated": [],
+        "prompt_tokens": 991066,
+        "generated_tokens": 81282,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "d8b9b3e3269640be945aabe1309936d3",
+    "started": "2026-11-20T17:51:17+00:00",
+    "updated": "2026-11-20T17:54:31+00:00",
+    "host": "gpu",
+    "slurm_job_id": "12348",
+    "python": "3.12.16",
+    "packages": {
+      "model": "3.2.1",
+      "logger": "1.7.0",
+      "vllm": "0.33.0",
+      "torch": "2.14.0",
+      "transformers": "5.20.2"
+    },
+    "model": {
+      "id": "mistralai/Mistral-Small-3.1-24B-Instruct-2503",
+      "index": 5,
+      "revision": "68faf511d618ef198fef186659617cfd2eb8e33a"
+    },
+    "gpus": {
+      "count": 2,
+      "names": [
+        "NVIDIA A40",
+        "NVIDIA A40"
+      ],
+      "cuda": "13.0"
+    },
+    "prompt_files": {
+      "single_prompt.md": "098d2feeddc5905866da3a7e69805e4989110bc039b9c414a63fb277a92700e8",
+      "multiple_prompt1.md": "336e8bab5e7650f96c105ebab7d19998d2938c4e29b8df7273091555e11e6898",
+      "multiple_prompt2.md": "999693b4c0715509ff5f73cfa7876f20668da0f96ed8a92c8790af67cd791580",
+      "multiple_prompt3.md": "156065102a9113bb3a198f2981bae4de3b80e9627edc18b1d8ca7365b333cf4c"
+    },
+    "files": {
+      "checkpoint": "./data/tmp/syntype_Mistral-Small-3.1-24B-Instruct-2503_Test_NoDef_NoCom_NoStr_NoCOT_FS.json",
+      "prompt_log": "./data/logs/prompts_Mistral-Small-3.1-24B-Instruct-2503_Test_NoDef_NoCom_NoStr_NoCOT_FS.log"
+    },
+    "config": {
+      "model_id": [
+        "google/medgemma-4b-it",
+        "Qwen/Qwen3-4B-Instruct-2507",
+        "mistralai/Mistral-7B-Instruct-v0.2",
+        "Qwen/Qwen3-30B-A3B-Instruct-2507-FP8",
+        "google/medgemma-27b-text-it",
+        "mistralai/Mistral-Small-3.1-24B-Instruct-2503"
+      ],
+      "revision": {},
+      "seed": 2898231092,
+      "temperature": 0.01,
+      "top_p": 0.95,
+      "max_model_len": 32768,
+      "max_num_batched_tokens": 16384,
+      "enforce_eager": false,
+      "gpu_memory_utilization": 0.9,
+      "dtype": "auto",
+      "quantization": null,
+      "enable_prefix_caching": true,
+      "enable_thinking": null,
+      "reasoning_start_tag": "<think>",
+      "reasoning_end_tag": "</think>",
+      "max_tokens": 16384,
+      "prompt_log_folder": "./data/logs/",
+      "prompt_log_file": "prompts.log",
+      "device": "cuda",
+      "metadata_folder": "./data/logs/",
+      "metadata_file": "run_metadata.json",
+      "prompt_folder": "./prompts/",
+      "prompt_files": [
+        "single_prompt.md",
+        "multiple_prompt1.md",
+        "multiple_prompt2.md",
+        "multiple_prompt3.md"
+      ],
+      "prompt_tmp_file": "syntype.json",
+      "prompt_tmp_folder": "./data/tmp/",
+      "chunk_size": 500,
+      "expert_parallel_models": [
+        "Qwen3-30B"
+      ]
+    },
+    "generations": [
+      {
+        "started": "2026-11-20T17:53:47+00:00",
+        "seed": 2898231092,
+        "finished": "2026-11-20T17:54:31+00:00",
+        "seconds": 43.4,
+        "histories": 1000,
+        "answers": 1000,
+        "stored": 0,
+        "shared": 0,
+        "skipped": [],
+        "truncated": [],
+        "prompt_tokens": 967103,
+        "generated_tokens": 76057,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "268bfc1a288e4ba5b17963abce31dd7b",
+    "started": "2026-11-20T17:36:31+00:00",
+    "updated": "2026-11-20T18:05:21+00:00",
+    "host": "gpu",
+    "slurm_job_id": "12349",
+    "python": "3.12.16",
+    "packages": {
+      "model": "3.2.1",
+      "logger": "1.7.0",
+      "vllm": "0.33.0",
+      "torch": "2.14.0",
+      "transformers": "5.20.2"
+    },
+    "model": {
+      "id": "google/medgemma-4b-it",
+      "index": 0,
+      "revision": "290cda5eeccbee130f987c4ad74a59ae6f196408"
+    },
+    "gpus": {
+      "count": 2,
+      "names": [
+        "NVIDIA A40",
+        "NVIDIA A40"
+      ],
+      "cuda": "13.0"
+    },
+    "prompt_files": {
+      "single_prompt.md": "098d2feeddc5905866da3a7e69805e4989110bc039b9c414a63fb277a92700e8",
+      "multiple_prompt1.md": "336e8bab5e7650f96c105ebab7d19998d2938c4e29b8df7273091555e11e6898",
+      "multiple_prompt2.md": "999693b4c0715509ff5f73cfa7876f20668da0f96ed8a92c8790af67cd791580",
+      "multiple_prompt3.md": "156065102a9113bb3a198f2981bae4de3b80e9627edc18b1d8ca7365b333cf4c"
+    },
+    "files": {
+      "checkpoint": "./data/tmp/syntype_medgemma-4b-it_NoTest_NoDef_NoCom_NoStr_NoCOT_FS.json",
+      "prompt_log": "./data/logs/prompts_medgemma-4b-it_NoTest_NoDef_NoCom_NoStr_NoCOT_FS.log"
+    },
+    "config": {
+      "model_id": [
+        "google/medgemma-4b-it",
+        "Qwen/Qwen3-4B-Instruct-2507",
+        "mistralai/Mistral-7B-Instruct-v0.2",
+        "Qwen/Qwen3-30B-A3B-Instruct-2507-FP8",
+        "google/medgemma-27b-text-it",
+        "mistralai/Mistral-Small-3.1-24B-Instruct-2503"
+      ],
+      "revision": {},
+      "seed": 2898231092,
+      "temperature": 0.01,
+      "top_p": 0.95,
+      "max_model_len": 32768,
+      "max_num_batched_tokens": 16384,
+      "enforce_eager": false,
+      "gpu_memory_utilization": 0.9,
+      "dtype": "auto",
+      "quantization": null,
+      "enable_prefix_caching": true,
+      "enable_thinking": null,
+      "reasoning_start_tag": "<think>",
+      "reasoning_end_tag": "</think>",
+      "max_tokens": 16384,
+      "prompt_log_folder": "./data/logs/",
+      "prompt_log_file": "prompts.log",
+      "device": "cuda",
+      "metadata_folder": "./data/logs/",
+      "metadata_file": "run_metadata.json",
+      "prompt_folder": "./prompts/",
+      "prompt_files": [
+        "single_prompt.md",
+        "multiple_prompt1.md",
+        "multiple_prompt2.md",
+        "multiple_prompt3.md"
+      ],
+      "prompt_tmp_file": "syntype.json",
+      "prompt_tmp_folder": "./data/tmp/",
+      "chunk_size": 500,
+      "expert_parallel_models": [
+        "Qwen3-30B"
+      ]
+    },
+    "generations": [
+      {
+        "started": "2026-11-20T17:38:22+00:00",
+        "seed": 2898231092,
+        "finished": "2026-11-20T18:05:21+00:00",
+        "seconds": 1618.9,
+        "histories": 51498,
+        "answers": 51497,
+        "stored": 0,
+        "shared": 1,
+        "skipped": [],
+        "truncated": [
+          24642,
+          32393,
+          32446
+        ],
+        "prompt_tokens": 51000259,
+        "generated_tokens": 4018084,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "c7c9a334bc3d4e789f8e8b3339995637",
+    "started": "2026-11-20T18:07:00+00:00",
+    "updated": "2026-11-20T18:37:23+00:00",
+    "host": "gpu",
+    "slurm_job_id": "12349",
+    "python": "3.12.16",
+    "packages": {
+      "model": "3.2.1",
+      "logger": "1.7.0",
+      "vllm": "0.33.0",
+      "torch": "2.14.0",
+      "transformers": "5.20.2"
+    },
+    "model": {
+      "id": "Qwen/Qwen3-4B-Instruct-2507",
+      "index": 1,
+      "revision": "cdbee75f17c01a7cc42f958dc650907174af0554"
+    },
+    "gpus": {
+      "count": 2,
+      "names": [
+        "NVIDIA A40",
+        "NVIDIA A40"
+      ],
+      "cuda": "13.0"
+    },
+    "prompt_files": {
+      "single_prompt.md": "098d2feeddc5905866da3a7e69805e4989110bc039b9c414a63fb277a92700e8",
+      "multiple_prompt1.md": "336e8bab5e7650f96c105ebab7d19998d2938c4e29b8df7273091555e11e6898",
+      "multiple_prompt2.md": "999693b4c0715509ff5f73cfa7876f20668da0f96ed8a92c8790af67cd791580",
+      "multiple_prompt3.md": "156065102a9113bb3a198f2981bae4de3b80e9627edc18b1d8ca7365b333cf4c"
+    },
+    "files": {
+      "checkpoint": "./data/tmp/syntype_Qwen3-4B-Instruct-2507_NoTest_NoDef_NoCom_NoStr_NoCOT_FS.json",
+      "prompt_log": "./data/logs/prompts_Qwen3-4B-Instruct-2507_NoTest_NoDef_NoCom_NoStr_NoCOT_FS.log"
+    },
+    "config": {
+      "model_id": [
+        "google/medgemma-4b-it",
+        "Qwen/Qwen3-4B-Instruct-2507",
+        "mistralai/Mistral-7B-Instruct-v0.2",
+        "Qwen/Qwen3-30B-A3B-Instruct-2507-FP8",
+        "google/medgemma-27b-text-it",
+        "mistralai/Mistral-Small-3.1-24B-Instruct-2503"
+      ],
+      "revision": {},
+      "seed": 2898231092,
+      "temperature": 0.01,
+      "top_p": 0.95,
+      "max_model_len": 32768,
+      "max_num_batched_tokens": 16384,
+      "enforce_eager": false,
+      "gpu_memory_utilization": 0.9,
+      "dtype": "auto",
+      "quantization": null,
+      "enable_prefix_caching": true,
+      "enable_thinking": null,
+      "reasoning_start_tag": "<think>",
+      "reasoning_end_tag": "</think>",
+      "max_tokens": 16384,
+      "prompt_log_folder": "./data/logs/",
+      "prompt_log_file": "prompts.log",
+      "device": "cuda",
+      "metadata_folder": "./data/logs/",
+      "metadata_file": "run_metadata.json",
+      "prompt_folder": "./prompts/",
+      "prompt_files": [
+        "single_prompt.md",
+        "multiple_prompt1.md",
+        "multiple_prompt2.md",
+        "multiple_prompt3.md"
+      ],
+      "prompt_tmp_file": "syntype.json",
+      "prompt_tmp_folder": "./data/tmp/",
+      "chunk_size": 500,
+      "expert_parallel_models": [
+        "Qwen3-30B"
+      ]
+    },
+    "generations": [
+      {
+        "started": "2026-11-20T18:08:50+00:00",
+        "seed": 2898231092,
+        "finished": "2026-11-20T18:37:23+00:00",
+        "seconds": 1712.5,
+        "histories": 51498,
+        "answers": 51497,
+        "stored": 0,
+        "shared": 1,
+        "skipped": [],
+        "truncated": [],
+        "prompt_tokens": 49138564,
+        "generated_tokens": 5285797,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "fd6941d2a2684f6293a3cbeffb70e5f3",
+    "started": "2026-11-20T18:38:18+00:00",
+    "updated": "2026-11-20T19:11:18+00:00",
+    "host": "gpu",
+    "slurm_job_id": "12349",
+    "python": "3.12.16",
+    "packages": {
+      "model": "3.2.1",
+      "logger": "1.7.0",
+      "vllm": "0.33.0",
+      "torch": "2.14.0",
+      "transformers": "5.20.2"
+    },
+    "model": {
+      "id": "mistralai/Mistral-7B-Instruct-v0.2",
+      "index": 2,
+      "revision": "63a8b081895390a26e140280378bc85ec8bce07a"
+    },
+    "gpus": {
+      "count": 2,
+      "names": [
+        "NVIDIA A40",
+        "NVIDIA A40"
+      ],
+      "cuda": "13.0"
+    },
+    "prompt_files": {
+      "single_prompt.md": "098d2feeddc5905866da3a7e69805e4989110bc039b9c414a63fb277a92700e8",
+      "multiple_prompt1.md": "336e8bab5e7650f96c105ebab7d19998d2938c4e29b8df7273091555e11e6898",
+      "multiple_prompt2.md": "999693b4c0715509ff5f73cfa7876f20668da0f96ed8a92c8790af67cd791580",
+      "multiple_prompt3.md": "156065102a9113bb3a198f2981bae4de3b80e9627edc18b1d8ca7365b333cf4c"
+    },
+    "files": {
+      "checkpoint": "./data/tmp/syntype_Mistral-7B-Instruct-v0.2_NoTest_NoDef_NoCom_NoStr_NoCOT_FS.json",
+      "prompt_log": "./data/logs/prompts_Mistral-7B-Instruct-v0.2_NoTest_NoDef_NoCom_NoStr_NoCOT_FS.log"
+    },
+    "config": {
+      "model_id": [
+        "google/medgemma-4b-it",
+        "Qwen/Qwen3-4B-Instruct-2507",
+        "mistralai/Mistral-7B-Instruct-v0.2",
+        "Qwen/Qwen3-30B-A3B-Instruct-2507-FP8",
+        "google/medgemma-27b-text-it",
+        "mistralai/Mistral-Small-3.1-24B-Instruct-2503"
+      ],
+      "revision": {},
+      "seed": 2898231092,
+      "temperature": 0.01,
+      "top_p": 0.95,
+      "max_model_len": 32768,
+      "max_num_batched_tokens": 16384,
+      "enforce_eager": false,
+      "gpu_memory_utilization": 0.9,
+      "dtype": "auto",
+      "quantization": null,
+      "enable_prefix_caching": true,
+      "enable_thinking": null,
+      "reasoning_start_tag": "<think>",
+      "reasoning_end_tag": "</think>",
+      "max_tokens": 16384,
+      "prompt_log_folder": "./data/logs/",
+      "prompt_log_file": "prompts.log",
+      "device": "cuda",
+      "metadata_folder": "./data/logs/",
+      "metadata_file": "run_metadata.json",
+      "prompt_folder": "./prompts/",
+      "prompt_files": [
+        "single_prompt.md",
+        "multiple_prompt1.md",
+        "multiple_prompt2.md",
+        "multiple_prompt3.md"
+      ],
+      "prompt_tmp_file": "syntype.json",
+      "prompt_tmp_folder": "./data/tmp/",
+      "chunk_size": 500,
+      "expert_parallel_models": [
+        "Qwen3-30B"
+      ]
+    },
+    "generations": [
+      {
+        "started": "2026-11-20T18:40:06+00:00",
+        "seed": 2898231092,
+        "finished": "2026-11-20T19:11:18+00:00",
+        "seconds": 1871.6,
+        "histories": 51498,
+        "answers": 51497,
+        "stored": 0,
+        "shared": 1,
+        "skipped": [],
+        "truncated": [],
+        "prompt_tokens": 59418678,
+        "generated_tokens": 4722066,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "9ccc1e8fa79a4ab2a5c1c0bc3f4813b6",
+    "started": "2026-11-20T19:12:27+00:00",
+    "updated": "2026-11-20T19:47:27+00:00",
+    "host": "gpu",
+    "slurm_job_id": "12349",
+    "python": "3.12.16",
+    "packages": {
+      "model": "3.2.1",
+      "logger": "1.7.0",
+      "vllm": "0.33.0",
+      "torch": "2.14.0",
+      "transformers": "5.20.2"
+    },
+    "model": {
+      "id": "Qwen/Qwen3-30B-A3B-Instruct-2507-FP8",
+      "index": 3,
+      "revision": "5a5a776300a41aaa681dd7ff0106608ef2bc90db"
+    },
+    "gpus": {
+      "count": 2,
+      "names": [
+        "NVIDIA A40",
+        "NVIDIA A40"
+      ],
+      "cuda": "13.0"
+    },
+    "prompt_files": {
+      "single_prompt.md": "098d2feeddc5905866da3a7e69805e4989110bc039b9c414a63fb277a92700e8",
+      "multiple_prompt1.md": "336e8bab5e7650f96c105ebab7d19998d2938c4e29b8df7273091555e11e6898",
+      "multiple_prompt2.md": "999693b4c0715509ff5f73cfa7876f20668da0f96ed8a92c8790af67cd791580",
+      "multiple_prompt3.md": "156065102a9113bb3a198f2981bae4de3b80e9627edc18b1d8ca7365b333cf4c"
+    },
+    "files": {
+      "checkpoint": "./data/tmp/syntype_Qwen3-30B-A3B-Instruct-2507-FP8_NoTest_NoDef_NoCom_NoStr_NoCOT_FS.json",
+      "prompt_log": "./data/logs/prompts_Qwen3-30B-A3B-Instruct-2507-FP8_NoTest_NoDef_NoCom_NoStr_NoCOT_FS.log"
+    },
+    "config": {
+      "model_id": [
+        "google/medgemma-4b-it",
+        "Qwen/Qwen3-4B-Instruct-2507",
+        "mistralai/Mistral-7B-Instruct-v0.2",
+        "Qwen/Qwen3-30B-A3B-Instruct-2507-FP8",
+        "google/medgemma-27b-text-it",
+        "mistralai/Mistral-Small-3.1-24B-Instruct-2503"
+      ],
+      "revision": {},
+      "seed": 2898231092,
+      "temperature": 0.01,
+      "top_p": 0.95,
+      "max_model_len": 32768,
+      "max_num_batched_tokens": 16384,
+      "enforce_eager": false,
+      "gpu_memory_utilization": 0.9,
+      "dtype": "auto",
+      "quantization": null,
+      "enable_prefix_caching": true,
+      "enable_thinking": null,
+      "reasoning_start_tag": "<think>",
+      "reasoning_end_tag": "</think>",
+      "max_tokens": 16384,
+      "prompt_log_folder": "./data/logs/",
+      "prompt_log_file": "prompts.log",
+      "device": "cuda",
+      "metadata_folder": "./data/logs/",
+      "metadata_file": "run_metadata.json",
+      "prompt_folder": "./prompts/",
+      "prompt_files": [
+        "single_prompt.md",
+        "multiple_prompt1.md",
+        "multiple_prompt2.md",
+        "multiple_prompt3.md"
+      ],
+      "prompt_tmp_file": "syntype.json",
+      "prompt_tmp_folder": "./data/tmp/",
+      "chunk_size": 500,
+      "expert_parallel_models": [
+        "Qwen3-30B"
+      ]
+    },
+    "generations": [
+      {
+        "started": "2026-11-20T19:14:59+00:00",
+        "seed": 2898231092,
+        "finished": "2026-11-20T19:47:27+00:00",
+        "seconds": 1948.5,
+        "histories": 51498,
+        "answers": 51497,
+        "stored": 0,
+        "shared": 1,
+        "skipped": [],
+        "truncated": [],
+        "prompt_tokens": 49138564,
+        "generated_tokens": 4802742,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "b156e1a9347448da94f03eae6c5ffb4a",
+    "started": "2026-11-20T19:48:24+00:00",
+    "updated": "2026-11-20T21:03:41+00:00",
+    "host": "gpu",
+    "slurm_job_id": "12349",
+    "python": "3.12.16",
+    "packages": {
+      "model": "3.2.1",
+      "logger": "1.7.0",
+      "vllm": "0.33.0",
+      "torch": "2.14.0",
+      "transformers": "5.20.2"
+    },
+    "model": {
+      "id": "google/medgemma-27b-text-it",
+      "index": 4,
+      "revision": "5b667cf2ddcf064085bc90952edb35a0edbfb79c"
+    },
+    "gpus": {
+      "count": 2,
+      "names": [
+        "NVIDIA A40",
+        "NVIDIA A40"
+      ],
+      "cuda": "13.0"
+    },
+    "prompt_files": {
+      "single_prompt.md": "098d2feeddc5905866da3a7e69805e4989110bc039b9c414a63fb277a92700e8",
+      "multiple_prompt1.md": "336e8bab5e7650f96c105ebab7d19998d2938c4e29b8df7273091555e11e6898",
+      "multiple_prompt2.md": "999693b4c0715509ff5f73cfa7876f20668da0f96ed8a92c8790af67cd791580",
+      "multiple_prompt3.md": "156065102a9113bb3a198f2981bae4de3b80e9627edc18b1d8ca7365b333cf4c"
+    },
+    "files": {
+      "checkpoint": "./data/tmp/syntype_medgemma-27b-text-it_NoTest_NoDef_NoCom_NoStr_NoCOT_FS.json",
+      "prompt_log": "./data/logs/prompts_medgemma-27b-text-it_NoTest_NoDef_NoCom_NoStr_NoCOT_FS.log"
+    },
+    "config": {
+      "model_id": [
+        "google/medgemma-4b-it",
+        "Qwen/Qwen3-4B-Instruct-2507",
+        "mistralai/Mistral-7B-Instruct-v0.2",
+        "Qwen/Qwen3-30B-A3B-Instruct-2507-FP8",
+        "google/medgemma-27b-text-it",
+        "mistralai/Mistral-Small-3.1-24B-Instruct-2503"
+      ],
+      "revision": {},
+      "seed": 2898231092,
+      "temperature": 0.01,
+      "top_p": 0.95,
+      "max_model_len": 32768,
+      "max_num_batched_tokens": 16384,
+      "enforce_eager": false,
+      "gpu_memory_utilization": 0.9,
+      "dtype": "auto",
+      "quantization": null,
+      "enable_prefix_caching": true,
+      "enable_thinking": null,
+      "reasoning_start_tag": "<think>",
+      "reasoning_end_tag": "</think>",
+      "max_tokens": 16384,
+      "prompt_log_folder": "./data/logs/",
+      "prompt_log_file": "prompts.log",
+      "device": "cuda",
+      "metadata_folder": "./data/logs/",
+      "metadata_file": "run_metadata.json",
+      "prompt_folder": "./prompts/",
+      "prompt_files": [
+        "single_prompt.md",
+        "multiple_prompt1.md",
+        "multiple_prompt2.md",
+        "multiple_prompt3.md"
+      ],
+      "prompt_tmp_file": "syntype.json",
+      "prompt_tmp_folder": "./data/tmp/",
+      "chunk_size": 500,
+      "expert_parallel_models": [
+        "Qwen3-30B"
+      ]
+    },
+    "generations": [
+      {
+        "started": "2026-11-20T19:51:43+00:00",
+        "seed": 2898231092,
+        "finished": "2026-11-20T21:03:41+00:00",
+        "seconds": 4318.3,
+        "histories": 51498,
+        "answers": 51497,
+        "stored": 0,
+        "shared": 1,
+        "skipped": [],
+        "truncated": [],
+        "prompt_tokens": 51000259,
+        "generated_tokens": 4051050,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "d507def2afe74349870f83845bea5647",
+    "started": "2026-11-20T21:04:24+00:00",
+    "updated": "2026-11-20T21:46:51+00:00",
+    "host": "gpu",
+    "slurm_job_id": "12349",
+    "python": "3.12.16",
+    "packages": {
+      "model": "3.2.1",
+      "logger": "1.7.0",
+      "vllm": "0.33.0",
+      "torch": "2.14.0",
+      "transformers": "5.20.2"
+    },
+    "model": {
+      "id": "mistralai/Mistral-Small-3.1-24B-Instruct-2503",
+      "index": 5,
+      "revision": "68faf511d618ef198fef186659617cfd2eb8e33a"
+    },
+    "gpus": {
+      "count": 2,
+      "names": [
+        "NVIDIA A40",
+        "NVIDIA A40"
+      ],
+      "cuda": "13.0"
+    },
+    "prompt_files": {
+      "single_prompt.md": "098d2feeddc5905866da3a7e69805e4989110bc039b9c414a63fb277a92700e8",
+      "multiple_prompt1.md": "336e8bab5e7650f96c105ebab7d19998d2938c4e29b8df7273091555e11e6898",
+      "multiple_prompt2.md": "999693b4c0715509ff5f73cfa7876f20668da0f96ed8a92c8790af67cd791580",
+      "multiple_prompt3.md": "156065102a9113bb3a198f2981bae4de3b80e9627edc18b1d8ca7365b333cf4c"
+    },
+    "files": {
+      "checkpoint": "./data/tmp/syntype_Mistral-Small-3.1-24B-Instruct-2503_NoTest_NoDef_NoCom_NoStr_NoCOT_FS.json",
+      "prompt_log": "./data/logs/prompts_Mistral-Small-3.1-24B-Instruct-2503_NoTest_NoDef_NoCom_NoStr_NoCOT_FS.log"
+    },
+    "config": {
+      "model_id": [
+        "google/medgemma-4b-it",
+        "Qwen/Qwen3-4B-Instruct-2507",
+        "mistralai/Mistral-7B-Instruct-v0.2",
+        "Qwen/Qwen3-30B-A3B-Instruct-2507-FP8",
+        "google/medgemma-27b-text-it",
+        "mistralai/Mistral-Small-3.1-24B-Instruct-2503"
+      ],
+      "revision": {},
+      "seed": 2898231092,
+      "temperature": 0.01,
+      "top_p": 0.95,
+      "max_model_len": 32768,
+      "max_num_batched_tokens": 16384,
+      "enforce_eager": false,
+      "gpu_memory_utilization": 0.9,
+      "dtype": "auto",
+      "quantization": null,
+      "enable_prefix_caching": true,
+      "enable_thinking": null,
+      "reasoning_start_tag": "<think>",
+      "reasoning_end_tag": "</think>",
+      "max_tokens": 16384,
+      "prompt_log_folder": "./data/logs/",
+      "prompt_log_file": "prompts.log",
+      "device": "cuda",
+      "metadata_folder": "./data/logs/",
+      "metadata_file": "run_metadata.json",
+      "prompt_folder": "./prompts/",
+      "prompt_files": [
+        "single_prompt.md",
+        "multiple_prompt1.md",
+        "multiple_prompt2.md",
+        "multiple_prompt3.md"
+      ],
+      "prompt_tmp_file": "syntype.json",
+      "prompt_tmp_folder": "./data/tmp/",
+      "chunk_size": 500,
+      "expert_parallel_models": [
+        "Qwen3-30B"
+      ]
+    },
+    "generations": [
+      {
+        "started": "2026-11-20T21:06:50+00:00",
+        "seed": 2898231092,
+        "finished": "2026-11-20T21:46:51+00:00",
+        "seconds": 2401.1,
+        "histories": 51498,
+        "answers": 51497,
+        "stored": 0,
+        "shared": 1,
+        "skipped": [],
+        "truncated": [],
+        "prompt_tokens": 49756193,
+        "generated_tokens": 3865455,
+        "reasoning_tokens": 0
+      }
+    ]
   }
 ]

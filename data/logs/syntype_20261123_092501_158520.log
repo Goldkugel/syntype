@@ -1,0 +1,124 @@
+[2026-11-23 09:25:01] [INFO   ] (0 Minutes) Command: python3 ./src/SynTypeClassification.py
+[2026-11-23 09:25:01] [INFO   ] (0 Minutes) The transformed HPO is up to date.
+[2026-11-23 09:25:01] [INFO   ] (0 Minutes) The development and evaluation set are up to date.
+[2026-11-23 09:25:01] [INFO   ] (0 Minutes) "embed.development.csv" was made with other or unrecorded settings: "cosine_distance".
+[2026-11-23 09:25:01] [INFO   ] (0 Minutes) Embedding the development set...
+[2026-11-23 09:25:07] [INFO   ] (0 Minutes) ==========================================================================================
+[2026-11-23 09:25:07] [INFO   ] (0 Minutes) =                             Embedding the Development Set                              =
+[2026-11-23 09:25:07] [INFO   ] (0 Minutes) ==========================================================================================
+[2026-11-23 09:25:07] [INFO   ] (0 Minutes) Reading file 'hpo.development.csv'...
+[2026-11-23 09:25:07] [INFO   ] (0 Minutes) Reading file 'hpo.development.csv' completed.
+[2026-11-23 09:25:07] [INFO   ] (0 Minutes) Filtering the labels and synonyms...
+[2026-11-23 09:25:07] [INFO   ] (0 Minutes) Found 956 labels and 1000 synonyms (0 of a concept without label).
+[2026-11-23 09:25:07] [INFO   ] (0 Minutes) Filtering the labels and synonyms completed.
+[2026-11-23 09:25:07] [INFO   ] (0 Minutes) Embedding the synonyms and labels with all embedding models...
+[2026-11-23 09:25:07] [INFO   ] (0 Minutes) Setting up model 1/1 "SapBERT-from-PubMedBERT-fulltext"...
+[2026-11-23 09:25:07] [INFO   ] (0 Minutes) Loading model(s)...
+[2026-11-23 09:25:07] [INFO   ] (0 Minutes) Loading embedding model 'cambridgeltl/SapBERT-from-PubMedBERT-fulltext'...
+[2026-11-23 09:25:07] [INFO   ] (0 Minutes) Revision: '090663c3ae57bf35ffe4d0d468a2a88d03051a4d'.
+[2026-11-23 09:25:07] [INFO   ] (0 Minutes) Pooling: 'cls'.
+[2026-11-23 09:25:07] [INFO   ] (0 Minutes) Backend: 'torch'.
+[2026-11-23 09:25:07] [INFO   ] (0 Minutes) Device: 'cpu'.
+[2026-11-23 09:25:08] [WARNING] (0 Minutes) 'SapBERT-from-PubMedBERT-fulltext': pooling 'cls' replaces the model's own 'mean'.
+[2026-11-23 09:25:08] [INFO   ] (0 Minutes) Terms are lowercased.
+[2026-11-23 09:25:08] [INFO   ] (0 Minutes) Loading embedding model 'cambridgeltl/SapBERT-from-PubMedBERT-fulltext' completed.
+[2026-11-23 09:25:08] [INFO   ] (0 Minutes) Loading model(s) completed.
+[2026-11-23 09:25:08] [INFO   ] (0 Minutes) Setting up model 1/1 "SapBERT-from-PubMedBERT-fulltext" completed.
+[2026-11-23 09:25:08] [INFO   ] (0 Minutes) Embedding the labels...
+[2026-11-23 09:25:17] [INFO   ] (0 Minutes) 'SapBERT-from-PubMedBERT-fulltext': 956 distinct term(s) loaded from cache, 0 to encode.
+[2026-11-23 09:25:17] [INFO   ] (0 Minutes) Embedding the labels completed.
+[2026-11-23 09:25:17] [INFO   ] (0 Minutes) Embedding the synonyms...
+[2026-11-23 09:25:26] [INFO   ] (0 Minutes) 'SapBERT-from-PubMedBERT-fulltext': 1000 distinct term(s) loaded from cache, 0 to encode.
+[2026-11-23 09:25:26] [INFO   ] (0 Minutes) Embedding the synonyms completed.
+[2026-11-23 09:25:26] [INFO   ] (0 Minutes) SapBERT-from-PubMedBERT-fulltext, cosine distance to the label: 1000 synonyms (0 without label).
+[2026-11-23 09:25:26] [INFO   ] (0 Minutes) All:
+[2026-11-23 09:25:26] [INFO   ] (0 Minutes)   mean 0.1604, std 0.1225.
+[2026-11-23 09:25:26] [INFO   ] (0 Minutes)   min 0.0010, max 0.7595.
+[2026-11-23 09:25:26] [INFO   ] (0 Minutes) Gold type "expert" (500):
+[2026-11-23 09:25:26] [INFO   ] (0 Minutes)   mean 0.1523, std 0.1359.
+[2026-11-23 09:25:26] [INFO   ] (0 Minutes)   min 0.0010, max 0.7595.
+[2026-11-23 09:25:26] [INFO   ] (0 Minutes) Gold type "layperson" (500):
+[2026-11-23 09:25:26] [INFO   ] (0 Minutes)   mean 0.1685, std 0.1069.
+[2026-11-23 09:25:26] [INFO   ] (0 Minutes)   min 0.0060, max 0.7418.
+[2026-11-23 09:25:26] [INFO   ] (0 Minutes) Normalised with mean 0.1604 and std 0.1225.
+[2026-11-23 09:25:26] [INFO   ] (0 Minutes) Normalised, all:
+[2026-11-23 09:25:26] [INFO   ] (0 Minutes)   mean 0.0001, std 0.9997.
+[2026-11-23 09:25:26] [INFO   ] (0 Minutes)   min -1.3010, max 4.8909.
+[2026-11-23 09:25:26] [INFO   ] (0 Minutes) Normalised, gold type "expert":
+[2026-11-23 09:25:26] [INFO   ] (0 Minutes)   mean -0.0663, std 1.1091.
+[2026-11-23 09:25:26] [INFO   ] (0 Minutes)   min -1.3010, max 4.8909.
+[2026-11-23 09:25:26] [INFO   ] (0 Minutes) Normalised, gold type "layperson":
+[2026-11-23 09:25:26] [INFO   ] (0 Minutes)   mean 0.0664, std 0.8728.
+[2026-11-23 09:25:26] [INFO   ] (0 Minutes)   min -1.2607, max 4.7462.
+[2026-11-23 09:25:26] [INFO   ] (0 Minutes) Set in config.yaml:
+[2026-11-23 09:25:26] [INFO   ] (0 Minutes)   syntype.cosine_distance_mean: 0.1604 (now 0.1604).
+[2026-11-23 09:25:26] [INFO   ] (0 Minutes)   syntype.cosine_distance_std: 0.1225 (now 0.1225).
+[2026-11-23 09:25:26] [INFO   ] (0 Minutes) Strictly standardized mean difference [expert - layperson]: -0.0940.
+[2026-11-23 09:25:26] [INFO   ] (0 Minutes) Difference of the means -0.1327, of the stds 0.2363.
+[2026-11-23 09:25:26] [INFO   ] (0 Minutes) Embedding the synonyms and labels with all embedding models completed.
+[2026-11-23 09:25:26] [INFO   ] (0 Minutes) Writing to a temporary file first...
+[2026-11-23 09:25:26] [INFO   ] (0 Minutes) Writing file 'embed.development.csv.141471-125323542808384.tmp'...
+[2026-11-23 09:25:26] [INFO   ] (0 Minutes) Writing file 'embed.development.csv.141471-125323542808384.tmp' completed.
+[2026-11-23 09:25:26] [INFO   ] (0 Minutes) Writing to a temporary file first completed.
+[2026-11-23 09:25:26] [INFO   ] (0 Minutes) Replacing original data with temporary data...
+[2026-11-23 09:25:26] [INFO   ] (0 Minutes) Replacing original data with temporary data completed.
+[2026-11-23 09:25:26] [INFO   ] (0 Minutes) Embedding the development set took 00:00:25.31.
+[2026-11-23 09:25:26] [INFO   ] (0 Minutes) "embed.csv" was made with other or unrecorded settings: "cosine_distance".
+[2026-11-23 09:25:26] [INFO   ] (0 Minutes) Embedding the evaluation set...
+[2026-11-23 09:25:26] [INFO   ] (0 Minutes) ==========================================================================================
+[2026-11-23 09:25:26] [INFO   ] (0 Minutes) =                              Embedding the Evaluation Set                              =
+[2026-11-23 09:25:26] [INFO   ] (0 Minutes) ==========================================================================================
+[2026-11-23 09:25:26] [INFO   ] (0 Minutes) Reading file 'hpo.evaluation.csv'...
+[2026-11-23 09:25:26] [INFO   ] (0 Minutes) Reading file 'hpo.evaluation.csv' completed.
+[2026-11-23 09:25:26] [INFO   ] (0 Minutes) Filtering the labels and synonyms...
+[2026-11-23 09:25:27] [INFO   ] (0 Minutes) Found 18651 labels and 51498 synonyms (0 of a concept without label).
+[2026-11-23 09:25:27] [INFO   ] (0 Minutes) Filtering the labels and synonyms completed.
+[2026-11-23 09:25:27] [INFO   ] (0 Minutes) Embedding the synonyms and labels with all embedding models...
+[2026-11-23 09:25:27] [INFO   ] (0 Minutes) Setting up model 1/1 "SapBERT-from-PubMedBERT-fulltext"...
+[2026-11-23 09:25:27] [INFO   ] (0 Minutes) Loading model(s)...
+[2026-11-23 09:25:27] [INFO   ] (0 Minutes) Loading embedding model 'cambridgeltl/SapBERT-from-PubMedBERT-fulltext'...
+[2026-11-23 09:25:27] [INFO   ] (0 Minutes) Revision: '090663c3ae57bf35ffe4d0d468a2a88d03051a4d'.
+[2026-11-23 09:25:27] [INFO   ] (0 Minutes) Pooling: 'cls'.
+[2026-11-23 09:25:27] [INFO   ] (0 Minutes) Backend: 'torch'.
+[2026-11-23 09:25:27] [INFO   ] (0 Minutes) Device: 'cpu'.
+[2026-11-23 09:25:27] [WARNING] (0 Minutes) 'SapBERT-from-PubMedBERT-fulltext': pooling 'cls' replaces the model's own 'mean'.
+[2026-11-23 09:25:27] [INFO   ] (0 Minutes) Terms are lowercased.
+[2026-11-23 09:25:27] [INFO   ] (0 Minutes) Loading embedding model 'cambridgeltl/SapBERT-from-PubMedBERT-fulltext' completed.
+[2026-11-23 09:25:27] [INFO   ] (0 Minutes) Loading model(s) completed.
+[2026-11-23 09:25:27] [INFO   ] (0 Minutes) Setting up model 1/1 "SapBERT-from-PubMedBERT-fulltext" completed.
+[2026-11-23 09:25:27] [INFO   ] (0 Minutes) Embedding the labels...
+[2026-11-23 09:25:36] [INFO   ] (0 Minutes) 'SapBERT-from-PubMedBERT-fulltext': 18638 distinct term(s) loaded from cache, 0 to encode.
+[2026-11-23 09:25:36] [INFO   ] (0 Minutes) Embedding the labels completed.
+[2026-11-23 09:25:36] [INFO   ] (0 Minutes) Embedding the synonyms...
+[2026-11-23 09:25:45] [INFO   ] (0 Minutes) 'SapBERT-from-PubMedBERT-fulltext': 50960 distinct term(s) loaded from cache, 0 to encode.
+[2026-11-23 09:25:45] [INFO   ] (0 Minutes) Embedding the synonyms completed.
+[2026-11-23 09:25:46] [INFO   ] (0 Minutes) SapBERT-from-PubMedBERT-fulltext, cosine distance to the label: 51498 synonyms (0 without label).
+[2026-11-23 09:25:46] [INFO   ] (0 Minutes) All:
+[2026-11-23 09:25:46] [INFO   ] (0 Minutes)   mean 0.1624, std 0.1399.
+[2026-11-23 09:25:46] [INFO   ] (0 Minutes)   min 0.0000, max 0.8059.
+[2026-11-23 09:25:46] [INFO   ] (0 Minutes) Gold type "expert" (45397):
+[2026-11-23 09:25:46] [INFO   ] (0 Minutes)   mean 0.1615, std 0.1439.
+[2026-11-23 09:25:46] [INFO   ] (0 Minutes)   min 0.0000, max 0.8059.
+[2026-11-23 09:25:46] [INFO   ] (0 Minutes) Gold type "layperson" (6101):
+[2026-11-23 09:25:46] [INFO   ] (0 Minutes)   mean 0.1688, std 0.1050.
+[2026-11-23 09:25:46] [INFO   ] (0 Minutes)   min 0.0031, max 0.6769.
+[2026-11-23 09:25:46] [INFO   ] (0 Minutes) Normalised with mean 0.1604 and std 0.1225.
+[2026-11-23 09:25:46] [INFO   ] (0 Minutes) Normalised, all:
+[2026-11-23 09:25:46] [INFO   ] (0 Minutes)   mean 0.0164, std 1.1417.
+[2026-11-23 09:25:46] [INFO   ] (0 Minutes)   min -1.3094, max 5.2691.
+[2026-11-23 09:25:46] [INFO   ] (0 Minutes) Normalised, gold type "expert":
+[2026-11-23 09:25:46] [INFO   ] (0 Minutes)   mean 0.0094, std 1.1745.
+[2026-11-23 09:25:46] [INFO   ] (0 Minutes)   min -1.3094, max 5.2691.
+[2026-11-23 09:25:46] [INFO   ] (0 Minutes) Normalised, gold type "layperson":
+[2026-11-23 09:25:46] [INFO   ] (0 Minutes)   mean 0.0688, std 0.8570.
+[2026-11-23 09:25:46] [INFO   ] (0 Minutes)   min -1.2844, max 4.2162.
+[2026-11-23 09:25:46] [INFO   ] (0 Minutes) Strictly standardized mean difference [expert - layperson]: -0.0408.
+[2026-11-23 09:25:46] [INFO   ] (0 Minutes) Difference of the means -0.0594, of the stds 0.3175.
+[2026-11-23 09:25:46] [INFO   ] (0 Minutes) Embedding the synonyms and labels with all embedding models completed.
+[2026-11-23 09:25:46] [INFO   ] (0 Minutes) Writing to a temporary file first...
+[2026-11-23 09:25:46] [INFO   ] (0 Minutes) Writing file 'embed.csv.141471-125323542808384.tmp'...
+[2026-11-23 09:25:46] [INFO   ] (0 Minutes) Writing file 'embed.csv.141471-125323542808384.tmp' completed.
+[2026-11-23 09:25:46] [INFO   ] (0 Minutes) Writing to a temporary file first completed.
+[2026-11-23 09:25:46] [INFO   ] (0 Minutes) Replacing original data with temporary data...
+[2026-11-23 09:25:46] [INFO   ] (0 Minutes) Replacing original data with temporary data completed.
+[2026-11-23 09:25:46] [INFO   ] (0 Minutes) Embedding the evaluation set took 00:00:20.03.
